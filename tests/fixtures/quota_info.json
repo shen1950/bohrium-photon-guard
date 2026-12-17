@@ -1,0 +1,13 @@
+{
+  "code": 0,
+  "data": {
+    "total": 12345,
+    "quotaTotal": 4000,
+    "quotaAvailable": 3826,
+    "extraTotal": 8519,
+    "extraExpireTime": "",
+    "extraNextExpireAmount": 3000,
+    "extraExpire7DayAmount": 0,
+    "userType": "bohrVersion"
+  }
+}

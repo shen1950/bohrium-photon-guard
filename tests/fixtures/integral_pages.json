@@ -1,0 +1,93 @@
+{
+  "1": {
+    "code": 0,
+    "data": {
+      "totalPage": 2,
+      "items": [
+        {
+          "id": 1,
+          "eventType": 1,
+          "changeNum": 4000,
+          "createTime": "2026-12-15T00:00:00+08:00",
+          "expireAt": "2027-01-14",
+          "remark": "Plus会员权益",
+          "rechargeSource": 1
+        },
+        {
+          "id": 2,
+          "eventType": 1,
+          "changeNum": 3000,
+          "createTime": "2026-12-01T10:00:00+08:00",
+          "expireAt": "2026-12-25",
+          "remark": "学术写作升级赠送",
+          "rechargeSource": 1
+        },
+        {
+          "id": 3,
+          "eventType": 2,
+          "changeNum": 12,
+          "createTime": "2026-12-16T09:30:00+08:00",
+          "expireAt": "",
+          "remark": "模型网关按量结算"
+        },
+        {
+          "id": 4,
+          "eventType": 1,
+          "changeNum": 200,
+          "createTime": "2026-12-16T11:00:00+08:00",
+          "expireAt": "2027-06-30",
+          "remark": "学术搜索-AI小导师-退还"
+        }
+      ]
+    }
+  },
+  "2": {
+    "code": 0,
+    "data": {
+      "totalPage": 2,
+      "items": [
+        {
+          "id": 5,
+          "eventType": 1,
+          "changeNum": 1500,
+          "createTime": "2026-11-20T08:00:00+08:00",
+          "expireAt": "2027-03-15",
+          "remark": "邀请送光子",
+          "rechargeSource": 1
+        },
+        {
+          "id": 6,
+          "eventType": 1,
+          "changeNum": 50,
+          "createTime": "2026-12-10T08:00:00+08:00",
+          "expireAt": "",
+          "remark": "注册赠送"
+        },
+        {
+          "id": 7,
+          "eventType": 1,
+          "changeNum": 7,
+          "createTime": "2026-12-12T08:00:00+08:00",
+          "expireAt": "2027-02-01",
+          "remark": "Refund for aborted task"
+        },
+        {
+          "id": 8,
+          "eventType": 1,
+          "changeNum": 100,
+          "createTime": "2026-12-10T08:00:00+08:00",
+          "expireAt": "2027-01-05",
+          "remark": "社区任务奖励"
+        },
+        {
+          "id": 9,
+          "eventType": 9,
+          "changeNum": 1,
+          "createTime": "2026-12-13T08:00:00+08:00",
+          "expireAt": "",
+          "remark": "未知事件"
+        }
+      ]
+    }
+  }
+}

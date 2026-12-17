@@ -1,0 +1,9 @@
+{
+  "code": 0,
+  "data": {
+    "userId": "fixture-user-id",
+    "userName": "fixture-user",
+    "phone": "138****0000",
+    "extend": {"nickName": "fixture"}
+  }
+}

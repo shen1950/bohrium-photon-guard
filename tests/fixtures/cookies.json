@@ -1,0 +1,12 @@
+[
+  {
+    "raw_cookie": "brmToken=fake-brm-token-value; Path=/; Domain=.bohrium.com",
+    "domain": {"Suffix": "bohrium.com"},
+    "expires": {"AtUtc": "2027-03-15T00:00:00Z"}
+  },
+  {
+    "raw_cookie": "sso-brmToken=fake-sso-token-value; Path=/; Domain=.bohrium.com",
+    "domain": {"Suffix": "bohrium.com"},
+    "expires": {"AtUtc": "2027-03-15T00:00:00Z"}
+  }
+]
