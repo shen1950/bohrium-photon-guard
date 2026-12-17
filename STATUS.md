@@ -28,7 +28,8 @@
 
 - 本地：`D:\Claude\人工智能产品测试\projects\01-agent-tooling\bohrium-photon-guard\`
 - 远端：`https://github.com/shen1950/bohrium-photon-guard.git`（public，`main`）
-- commit：`9a530f2` `feat: add bohrium-photon-guard skill for Bohrium photon balance and ledger audit`
+- commit：`9a530f2` `feat: add bohrium-photon-guard skill for Bohrium photon balance and ledger audit`；`b1b9762` `chore: add STATUS and workspace hygiene config`
+- 注：`.wsproject` 已登记 `keep_in_root: ["SKILL.md"]`，避免 wsweep 把 Skill 入口文件当根目录产物收走。
 
 ## 是否已推送
 
